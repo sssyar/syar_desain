@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Alex Design | Professional Portfolio</title>
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&amp;family=Inter:wght@400;700&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Material Icons -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#d3e5f5",
+                        "on-tertiary-container": "#ffffff",
+                        "on-primary-fixed": "#001847",
+                        "on-secondary-fixed-variant": "#3e4753",
+                        "on-primary-fixed-variant": "#0040a0",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#116dff",
+                        "tertiary-container": "#68788d",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#d4e4fc",
+                        "background": "#f6faff",
+                        "surface": "#f6faff",
+                        "tertiary": "#505f73",
+                        "on-secondary-container": "#5c6572",
+                        "surface-dim": "#cbdcec",
+                        "surface-container-low": "#ebf5ff",
+                        "on-background": "#0c1d29",
+                        "surface-tint": "#0056d1",
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#b2c5ff",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#d9eafa",
+                        "secondary": "#565f6b",
+                        "surface-container-highest": "#d3e5f5",
+                        "surface-bright": "#f6faff",
+                        "on-tertiary-fixed-variant": "#39485b",
+                        "inverse-on-surface": "#e6f2ff",
+                        "primary-fixed": "#dae2ff",
+                        "secondary-fixed": "#dae3f2",
+                        "tertiary-fixed-dim": "#b8c8df",
+                        "on-surface": "#0c1d29",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#e0f0ff",
+                        "on-error-container": "#93000a",
+                        "outline-variant": "#c2c6d8",
+                        "error": "#ba1a1a",
+                        "secondary-fixed-dim": "#bec7d6",
+                        "secondary-container": "#dae3f2",
+                        "inverse-primary": "#b2c5ff",
+                        "on-primary-container": "#ffffff",
+                        "primary": "#0056d0",
+                        "on-surface-variant": "#424655",
+                        "inverse-surface": "#22323e",
+                        "on-tertiary-fixed": "#0c1c2e",
+                        "on-secondary-fixed": "#131c27",
+                        "outline": "#727787"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin": "32px",
+                        "columns": "12",
+                        "max-width": "1400px",
+                        "base": "8px",
+                        "section-v": "80px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "h1-mobile": ["Hanken Grotesk"],
+                        "body": ["Inter"],
+                        "h3": ["Inter"],
+                        "h1": ["Hanken Grotesk"],
+                        "h2": ["Inter"],
+                        "small": ["Inter"]
+                    },
+                    "fontSize": {
+                        "h1-mobile": ["30px", { "lineHeight": "40px", "fontWeight": "400" }],
+                        "body": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "h3": ["16px", { "lineHeight": "24px", "fontWeight": "700" }],
+                        "h1": ["36px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+                        "h2": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "small": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .project-card-shadow {
+            box-shadow: 0px 4px 20px rgba(0, 6, 36, 0.05);
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-surface font-body">
+    <!-- TopNavBar -->
+    <nav
+        class="fixed top-0 w-full h-[60px] z-50 bg-surface-container-lowest dark:bg-inverse-surface border-b border-outline-variant dark:border-on-surface-variant shadow-sm">
+        <div class="flex justify-between items-center max-w-[1400px] mx-auto px-margin h-full">
+            <div
+                class="font-h2 text-h2 font-bold text-on-background dark:text-background cursor-pointer active:opacity-80 transition-opacity">
+                ALEX_DESIGN</div>
+            <div class="hidden md:flex gap-8 items-center">
+                <a class="font-body text-body text-on-secondary-fixed-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 cursor-pointer"
+                    href="#">Projects</a>
+                <a class="font-body text-body text-on-secondary-fixed-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 cursor-pointer"
+                    href="#">About</a>
+                <a class="font-body text-body text-on-secondary-fixed-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 cursor-pointer"
+                    href="#">Services</a>
+                <a class="font-body text-body text-on-secondary-fixed-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 cursor-pointer"
+                    href="#">Testimonials</a>
+                <a class="font-body text-body text-on-secondary-fixed-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors duration-200 cursor-pointer"
+                    href="#">Contact</a>
+            </div>
+            <button
+                class="bg-primary-container text-on-primary-container px-[27px] py-[12px] rounded-lg font-h3 text-h3 cursor-pointer active:opacity-80 transition-opacity">Hire
+                Me</button>
+        </div>
+    </nav>
+    <main class="pt-[60px]">
+        <!-- Hero Section -->
+        <section
+            class="relative bg-gradient-to-b from-[#E7F0FF] to-[#F4F7FF] py-section-v flex items-center min-h-[600px]">
+            <div
+                class="max-w-[1400px] mx-auto px-margin w-full grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+                <div class="md:col-span-7">
+                    <h1 class="font-h1 text-h1-mobile md:text-h1 text-on-background mb-6 max-w-2xl">Human-centered
+                        design for digital experiences.</h1>
+                    <p class="font-body text-body text-on-surface-variant mb-10 max-w-xl">
+                        I bridge the gap between complex technology and intuitive usability. With a decade of expertise
+                        in UI/UX and product strategy, I help high-growth companies build digital products that people
+                        love to use.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <button
+                            class="bg-[#116DFF] text-white px-[27px] py-[12px] font-h3 text-h3 rounded-lg hover:opacity-90 transition-all cursor-pointer">View
+                            Projects</button>
+                        <button
+                            class="border border-[#116DFF] text-[#116DFF] bg-transparent px-[27px] py-[12px] font-h3 text-h3 rounded-lg hover:bg-primary-container/10 transition-all cursor-pointer">Get
+                            in Touch</button>
+                    </div>
+                </div>
+                <div class="hidden md:block md:col-span-5">
+                    <div
+                        class="aspect-square bg-white rounded-xl project-card-shadow border border-outline-variant p-4">
+                        <img class="w-full h-full object-cover rounded-lg"
+                            data-alt="A clean, minimalist 3D rendering of soft blue and white translucent spheres floating in a bright, ethereal space. The lighting is diffused and high-key, creating a professional light-mode aesthetic. The composition is balanced and modern, reflecting the core principles of human-centered digital design and high-end professional UI/UX work."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7yGrsN65jV5xXFL2tzzuGT25tYatjuFHlNitgNYUvprZ3tCizZbObTKwaQsGp8sKcObV-rCeiOdkO6JxSpwRxpc_MotzDEX6ty57SPymSsg_DyPtUkctCNCa7FOKWgdtqV8Ki6ibVDlTOWk2qcyaRRPr9ts2mUwr97Sv_Oq0He3RLK8UMsnfgLs1i1sMT-nFSFa3pKhCFdPunQfxog2vL3AP-jPwThulbVWa4muIpCJHQoPXfIMHR8_onJJwhcxwp5TjTSpU_Wql4" />
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Projects Section -->
+        <section class="py-section-v bg-white">
+            <div class="max-w-[1400px] mx-auto px-margin">
+                <div class="flex justify-between items-end mb-12">
+                    <h2 class="font-h2 text-h2 text-on-background">Featured Work</h2>
+                    <a class="font-h3 text-h3 text-primary hover:underline cursor-pointer" href="#">View Archive</a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                    <!-- Project Card 1 -->
+                    <div class="bg-white border border-[#DFE5EB] rounded-lg project-card-shadow overflow-hidden group">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="A sophisticated UI design for a fintech mobile application displayed on a high-resolution smartphone screen. The interface features a pristine white background with subtle Brand Blue accents, clean sans-serif typography, and elegant data visualizations. The lighting is bright and modern, set against a blurred professional office environment."
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAi5n6Ij47HqPHrZP7SfrQ_Ek09ikbbAzOkIW8cU5XFIKbxBiz9hlEP7Z7ZPZzChTwjwrbf4kReoopk-KaP4CEJzBoPn_H_Nnpe8AEFnetIiJRpNqT7YzEUqa1PhWTodk8s54B8gbYe3vkmiUAFtZ9ydzVuXNFiGYebezfsHrW2ygu5jRQ9CMCnb58ru_zbbeuofoW1rzTrVWQglr7ZBJifa8l5VBnxQs2qg2JMOJatcoQqGn3NmMqfP1p-gjzZc3pYngmoKt_jAXWN" />
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-h2 text-h2 text-on-background mb-2">Lumina Finance</h3>
+                            <p class="font-body text-body text-on-surface-variant mb-6">Revolutionizing personal wealth
+                                management through data-driven insights and radical simplicity.</p>
+                            <button
+                                class="text-primary font-h3 text-h3 flex items-center gap-2 cursor-pointer hover:opacity-80">
+                                Case Study
+                                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Project Card 2 -->
+                    <div class="bg-white border border-[#DFE5EB] rounded-lg project-card-shadow overflow-hidden group">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="A high-end SaaS dashboard interface designed for enterprise resource planning. The layout uses a structured 12-column grid with spacious margins and a palette of whites and light blues. The visual style is meticulous and authoritative, featuring custom iconography and a focus on clarity and professional information architecture."
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD67xXwx3Q8Luc7TlLI_x5C5uZ69Jp_8MVjRAfPmeqXEZnPTxebs8SQImmlzV3gPymR-7-bKKsFKC_pgF1s4Koi67wA3ZgwttTMfTkya3P5oJjD42iIRbuDMGgDJRtaU0EtH3RIya2wxOhD7JvSkcrjb-g6XfwHwtJ8q0otLw-4n3ozYAvs3fuovj-ZMjUxrCFl_WoJpraG2sQHJyIUOQsQMqUkgpMjVN-ITWP3WaOa2iZ6x6i-PPytddOI8e73r6OyYWg7BTku-qYM" />
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-h2 text-h2 text-on-background mb-2">Nexus ERP</h3>
+                            <p class="font-body text-body text-on-surface-variant mb-6">A comprehensive design system
+                                and enterprise dashboard for managing global supply chains.</p>
+                            <button
+                                class="text-primary font-h3 text-h3 flex items-center gap-2 cursor-pointer hover:opacity-80">
+                                Case Study
+                                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Project Card 3 -->
+                    <div class="bg-white border border-[#DFE5EB] rounded-lg project-card-shadow overflow-hidden group">
+                        <div class="aspect-[4/3] overflow-hidden">
+                            <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                data-alt="A lifestyle e-commerce mobile app showcase with a focus on high-quality product photography and minimal UI elements. The design utilizes generous whitespace, elegant thin-weight fonts, and a soft pastel color palette. The overall mood is approachable, premium, and focused on a seamless user journey through the product discovery phase."
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdvlXwadneK7Ju-kzc74A8di_kSSZuvR9Mu9pC-3U9cjImOxyhddugCDIGXRPS-JiAT2u6tVJFPGlhLUhLKbEexGSc-oMaEomt79L8aTfzS6KkwQ32zPhxKYCs9o5pagXfsZQ4gFZoHT2ElHJ6oQGgFxUjxFU21ocAa93jt2mmdQoT1B--qPuyn60HGmxS-drGjjVa9qwUqKqLoKU248Z7OAWF4fk2ilbuMs3ijvJkTnfk6mz8LutmfXdElAup_RXbr9efMvNgaM5K" />
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-h2 text-h2 text-on-background mb-2">Aura Lifestyle</h3>
+                            <p class="font-body text-body text-on-surface-variant mb-6">Defining the digital identity
+                                and e-commerce experience for a luxury sustainable home brand.</p>
+                            <button
+                                class="text-primary font-h3 text-h3 flex items-center gap-2 cursor-pointer hover:opacity-80">
+                                Case Study
+                                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Services Section -->
+        <section class="py-section-v bg-surface-container-low">
+            <div class="max-w-[1400px] mx-auto px-margin">
+                <div class="text-center mb-16">
+                    <h2 class="font-h2 text-h2 text-on-background mb-4">Services</h2>
+                    <p class="font-body text-body text-on-surface-variant max-w-2xl mx-auto">Providing end-to-end design
+                        solutions that align business goals with user needs.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Service 1 -->
+                    <div
+                        class="bg-white p-8 rounded-lg border border-[#DFE5EB] project-card-shadow flex flex-col items-start">
+                        <div
+                            class="w-12 h-12 bg-surface-container-highest rounded-lg flex items-center justify-center mb-6 text-primary">
+                            <span class="material-symbols-outlined text-[28px]">grading</span>
+                        </div>
+                        <h3 class="font-h2 text-h3 text-on-background mb-3">UI Design</h3>
+                        <p class="font-body text-body text-on-surface-variant mb-6">Crafting beautiful, pixel-perfect
+                            interfaces that resonate with your brand identity and delight users.</p>
+                        <span
+                            class="inline-flex items-center px-4 py-1 bg-[#D6E6FE] text-[#000624] rounded-full font-small text-small">Visual
+                            Identity</span>
+                    </div>
+                    <!-- Service 2 -->
+                    <div
+                        class="bg-white p-8 rounded-lg border border-[#DFE5EB] project-card-shadow flex flex-col items-start">
+                        <div
+                            class="w-12 h-12 bg-surface-container-highest rounded-lg flex items-center justify-center mb-6 text-primary">
+                            <span class="material-symbols-outlined text-[28px]">search_insights</span>
+                        </div>
+                        <h3 class="font-h2 text-h3 text-on-background mb-3">UX Research</h3>
+                        <p class="font-body text-body text-on-surface-variant mb-6">Validating ideas through rigorous
+                            user testing, interviews, and data analysis to ensure product-market fit.</p>
+                        <span
+                            class="inline-flex items-center px-4 py-1 bg-[#D6E6FE] text-[#000624] rounded-full font-small text-small">User
+                            Logic</span>
+                    </div>
+                    <!-- Service 3 -->
+                    <div
+                        class="bg-white p-8 rounded-lg border border-[#DFE5EB] project-card-shadow flex flex-col items-start">
+                        <div
+                            class="w-12 h-12 bg-surface-container-highest rounded-lg flex items-center justify-center mb-6 text-primary">
+                            <span class="material-symbols-outlined text-[28px]">grid_view</span>
+                        </div>
+                        <h3 class="font-h2 text-h3 text-on-background mb-3">Design Systems</h3>
+                        <p class="font-body text-body text-on-surface-variant mb-6">Building scalable component
+                            libraries that empower your engineering team to move faster and stay consistent.</p>
+                        <span
+                            class="inline-flex items-center px-4 py-1 bg-[#D6E6FE] text-[#000624] rounded-full font-small text-small">Scalability</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- CTA Section (Bonus for premium feel) -->
+        <section class="py-section-v bg-primary text-on-primary text-center">
+            <div class="max-w-[1400px] mx-auto px-margin">
+                <h2 class="font-h1 text-h1-mobile md:text-h1 mb-6">Ready to start your next project?</h2>
+                <p class="font-body text-body mb-10 opacity-90 max-w-2xl mx-auto">Let's collaborate to create something
+                    meaningful. I'm currently accepting new projects for Q4 2024.</p>
+                <button
+                    class="bg-white text-primary px-[27px] py-[12px] font-h3 text-h3 rounded-lg hover:bg-surface-bright transition-all cursor-pointer">Hire
+                    Alex Design</button>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="w-full py-base bg-surface-container-low dark:bg-surface-container-highest">
+        <div class="flex flex-col md:flex-row justify-between items-center max-w-[1400px] mx-auto px-margin py-base">
+            <div class="mb-4 md:mb-0">
+                <div class="font-h3 text-h3 font-bold text-on-surface dark:text-surface-bright mb-1">ALEX_DESIGN</div>
+                <p class="font-small text-small text-on-surface-variant">© 2024 Alex Design. All rights reserved.</p>
+            </div>
+            <div class="flex gap-6">
+                <a class="font-small text-small text-on-surface-variant hover:text-primary underline transition-all cursor-pointer"
+                    href="#">LinkedIn</a>
+                <a class="font-small text-small text-on-surface-variant hover:text-primary underline transition-all cursor-pointer"
+                    href="#">GitHub</a>
+                <a class="font-small text-small text-on-surface-variant hover:text-primary underline transition-all cursor-pointer"
+                    href="#">Dribbble</a>
+                <a class="font-small text-small text-on-surface-variant hover:text-primary underline transition-all cursor-pointer"
+                    href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
